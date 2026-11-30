@@ -727,3 +727,43 @@ small {
   /* input tetap 16px agar iPhone tidak otomatis zoom */
   .tema .form-control { font-size: 16px; }
 }.tema .pesan-sukses { color: #157347; }
+
+/* ===== HP, tahap 2: rapatkan bagian yang masih terasa besar ===== */
+@media (max-width: 575.98px) {
+  .tema { --bs-body-font-size: 13.5px; font-size: 13.5px; }
+  .tema main .lh-lg { line-height: 1.65 !important; }
+
+  .tema .hero { min-height: 440px; }
+  .tema .hero h1 { font-size: 26px; }
+  .tema .hero p { font-size: 13px; }
+  .tema .page-header { padding-top: 84px !important; }
+  .tema.dalam .page-header { padding-bottom: 36px !important; }
+  .tema .page-title { font-size: 24px; }
+  .tema .section-title, .tema .h4.section-heading { font-size: 19px; }
+  .tema .breadcrumb { margin-bottom: 8px !important; }
+
+  /* foto isi dan foto berita dibuat lebih pendek */
+  .tema main .ratio:not(.gallery-btn):has(> img) { --bs-aspect-ratio: 56.25% !important; }
+  .tema .products-section .card .ratio, .tema .card:has(.product-title) .ratio { --bs-aspect-ratio: 80% !important; }
+
+  /* galeri 2 kolom */
+  .tema .row:has(.gallery-btn) { --bs-gutter-x: 10px; --bs-gutter-y: 12px; }
+  .tema .row:has(.gallery-btn) > * { width: 50%; }
+  .tema .gallery-btn { border-radius: 12px; }
+  .tema .gallery-name { font-size: 12.5px; line-height: 1.35; }
+  .tema .gallery-cap { font-size: 11px; }
+
+  /* kartu langkah 01-04 jadi 2 kolom */
+  .tema .row.row-cols-sm-2.row-cols-lg-4 { --bs-gutter-x: 10px; --bs-gutter-y: 10px; }
+  .tema .row.row-cols-sm-2.row-cols-lg-4 > * { width: 50%; }
+
+  .tema main .card-body, .tema main .soft-card, .tema main .mission-item { padding: 12px !important; }
+  .tema .card-title, .tema .news-title, .tema .h6.section-heading { font-size: 14px; }
+  .tema .card-text, .tema .cta-box p, .tema main p.text-body-secondary, .tema .small, .tema small { font-size: 12.5px; }
+  .tema .cta-box { padding: 16px !important; }
+  .tema .cta-box h3 { font-size: 17px; }
+  .tema .cta-box .btn { align-self: flex-start; }
+
+  .tema .footer { padding-top: 24px !important; }
+  .tema .footer .row { --bs-gutter-y: 12px; }
+}
