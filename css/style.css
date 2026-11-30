@@ -562,7 +562,7 @@ small {
   /* menu terbuka sebagai kartu terpisah di bawah kapsul */
   .tema .navbar-collapse {
     position: absolute; top: calc(100% + 8px); left: 0; right: 0;
-    background: var(--krem); border-radius: 20px; padding: 0 12px;
+    background: var(--susu); border-radius: 20px; padding: 0 12px;
     box-shadow: 0 12px 30px rgba(11, 47, 94, .18);
     max-height: calc(100svh - 110px); overflow-y: auto;
   }
