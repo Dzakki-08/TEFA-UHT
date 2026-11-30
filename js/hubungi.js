@@ -1,6 +1,7 @@
 const form = document.getElementById("contactForm");
 const submitBtn = document.getElementById("submitBtn");
 const submitLabel = document.getElementById("submitLabel");
+const sukses = document.getElementById("pesanSukses");
 
 const rules = {
   nama: { check: (v) => v.length >= 2, message: "Nama wajib diisi (minimal 2 huruf)." },
@@ -31,6 +32,7 @@ Object.keys(rules).forEach((id) => {
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
+  sukses.textContent = "";
 
   const hasil = Object.keys(rules).map((id) => checkField(id));
   if (hasil.includes(false)) {
@@ -41,6 +43,11 @@ form.addEventListener("submit", (e) => {
   submitBtn.disabled = true;
   submitLabel.textContent = "Mengirim...";
   setTimeout(() => {
-    window.location.href = "terkirim.html";
+    // belum ada database: pesan tidak disimpan, form hanya dikosongkan
+    form.reset();
+    Object.keys(rules).forEach((id) => document.getElementById(id).removeAttribute("aria-invalid"));
+    submitBtn.disabled = false;
+    submitLabel.textContent = "Kirim";
+    sukses.textContent = "✅ Pesan berhasil dikirim";
   }, 600);
 });

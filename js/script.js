@@ -1,8 +1,5 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const judul = document.getElementById("successTitle");
-if (judul) judul.focus({ preventScroll: true });
-
 const items = document.querySelectorAll("[data-reveal]");
 
 if ("IntersectionObserver" in window) {

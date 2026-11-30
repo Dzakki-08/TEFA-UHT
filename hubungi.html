@@ -75,7 +75,7 @@
               <h2 class="h4 fw-bold section-heading mb-2">Kirim pesan</h2>
               <p class="small text-body-secondary mb-2">Tuliskan kebutuhan Anda agar percakapan dapat dimulai dengan lebih terarah.</p>
               <p class="small text-body-secondary mb-4">Formulir ini hanya simulasi. Pesan tidak dikirim atau disimpan.</p>
-              <form id="contactForm" action="terkirim.html" method="post" novalidate>
+              <form id="contactForm" novalidate>
                 <div class="mb-3">
                   <label for="nama" class="form-label">Nama</label>
                   <input type="text" class="form-control" id="nama" placeholder="masukkan nama" autocomplete="name" aria-describedby="namaError" required>
@@ -97,6 +97,8 @@
                   <div class="invalid-feedback" id="pesanError"></div>
                 </div>
                 <button type="submit" class="btn btn-primary btn-sm px-3" id="submitBtn"><span id="submitLabel">Kirim</span> →</button>
+                <!-- Pesan sukses: kotaknya selalu ada (kosong) agar dibaca pembaca layar saat diisi oleh js/hubungi.js -->
+                <p class="pesan-sukses fw-semibold mt-3 mb-0" id="pesanSukses" role="status"></p>
               </form>
             </div>
           </div>

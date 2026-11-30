@@ -476,49 +476,6 @@ small {
   font-size: 10px;
 }
 
-/* ===== PESAN TERKIRIM ===== */
-.success-box {
-  max-width: 620px;
-}
-
-.success-icon {
-  width: 56px;
-  height: 56px;
-  background: #e6f2ec;
-  animation: pop .45s ease both;
-}
-
-.icon-check {
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: #2f7d5b;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.success-title {
-  font-size: clamp(24px, 3vw, 32px);
-  color: var(--navy);
-  line-height: 1.25;
-}
-
-.success-title:focus {
-  outline: none;
-}
-
-@keyframes pop {
-  from {
-    opacity: 0;
-    transform: scale(.6);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
 /* ===== FOOTER ===== */
 .footer {
   background: var(--navy);
@@ -723,7 +680,6 @@ small {
 }
 .tema.dalam .page-header:has(+ .krem-band)::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath fill='%23fff8ec' d='M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z'/%3E%3C/svg%3E"); }
 @keyframes alir-judul { to { background-position-x: -1440px; } }
-.tema .success-title:focus { outline: none; }
 
 /* ===== HP (layar < 576px): semua diperkecil. Desktop dan tablet tidak berubah ===== */
 @media (max-width: 575.98px) {
@@ -749,7 +705,7 @@ small {
   .tema.dalam .page-header::after { height: 24px; }
   .tema .wave { height: 24px; }
   .tema .page-title { font-size: 28px; }
-  .tema .section-title, .tema .h4.section-heading, .tema .success-title { font-size: 21px; }
+  .tema .section-title, .tema .h4.section-heading { font-size: 21px; }
   .tema .cta-box { padding: 20px !important; }
   .tema .cta-box h3 { font-size: 19px; }
 
@@ -770,4 +726,4 @@ small {
 
   /* input tetap 16px agar iPhone tidak otomatis zoom */
   .tema .form-control { font-size: 16px; }
-}
+}.tema .pesan-sukses { color: #157347; }
