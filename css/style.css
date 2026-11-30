@@ -568,3 +568,159 @@ small {
     transform: none;
   }
 }
+
+/* ===== TEMA BARU untuk semua halaman (class "tema" di <body>) ===== */
+.tema {
+  --navy: #0b2f5e;
+  --biru: #1d6fd1;
+  --langit: #8ecdf5;
+  --susu: #eaf5ff;
+  --krem: #fff8ec;
+  --bs-body-font-size: 16px;
+  --bs-body-bg: var(--krem);
+  --bs-link-color-rgb: 29, 111, 209;
+  background: var(--krem);
+}
+.tema h1, .tema h2, .tema h3, .tema h4, .tema .brand-name {
+  font-family: "Fredoka", "Inter", sans-serif;
+  font-weight: 600 !important;
+}
+.tema .small, .tema small, .tema .brand-sub, .tema .eyebrow { font-size: 13px; }
+.tema .card-text, .tema .cta-box p, .tema main p.text-body-secondary { font-size: 16px; }
+
+/* Navbar kapsul */
+.tema .pill-nav { padding: 16px 12px 0; }
+.tema .pill {
+  background: rgba(255, 248, 236, .97);
+  border-radius: 34px;
+  padding: 10px 14px 10px 24px;
+  box-shadow: 0 10px 30px rgba(11, 47, 94, .18);
+}
+.tema .pill-nav .nav-link { font-size: 15px; padding: .5rem .9rem; border: 0; border-radius: 99px; }
+.tema .pill-nav .nav-link:hover { background: var(--susu); }
+.tema .pill-nav .nav-link.active { background: var(--biru); color: #fff; }
+.tema .pill-nav .nav-link:active { background: var(--biru); color: #fff; }
+.tema .navbar-toggler { border-radius: 99px; }
+@media (max-width: 991.98px) {
+  /* menu terbuka sebagai kartu terpisah di bawah kapsul */
+  .tema .navbar-collapse {
+    position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+    background: var(--krem); border-radius: 20px; padding: 0 12px;
+    box-shadow: 0 12px 30px rgba(11, 47, 94, .18);
+    max-height: calc(100svh - 110px); overflow-y: auto;
+  }
+  .tema .navbar-nav { padding: 12px 0; gap: 4px; }
+  .tema .pill { position: relative; }
+}
+
+/* Tombol kapsul membal */
+.tema .btn {
+  --bs-btn-border-radius: 99px;
+  font-size: 15px;
+  padding: .65rem 1.3rem;
+  transition: transform .25s cubic-bezier(.34, 1.8, .64, 1), background-color .2s;
+}
+.tema .btn:hover { transform: translateY(-3px); }
+.tema .btn:active { transform: scale(.97); }
+.tema .btn-primary {
+  --bs-btn-bg: var(--biru); --bs-btn-border-color: var(--biru);
+  --bs-btn-hover-bg: var(--navy); --bs-btn-hover-border-color: var(--navy);
+  background-image: none;
+}
+.tema :focus-visible { outline: 3px solid var(--biru); outline-offset: 3px; }
+.tema .footer :focus-visible { outline-color: var(--langit); }
+
+/* Hero: gelap hanya di sisi teks */
+.tema .hero { min-height: max(560px, 100svh); padding-top: 80px; }
+.tema .hero-overlay {
+  background: linear-gradient(90deg, rgba(11, 47, 94, .90) 0%, rgba(11, 47, 94, .72) 40%, rgba(11, 47, 94, .12) 70%, rgba(11, 47, 94, 0) 100%);
+}
+.tema .hero-eyebrow {
+  display: inline-block; background: var(--susu); color: var(--navy);
+  padding: .35rem .9rem; border-radius: 99px;
+}
+.tema .hero-line { background: var(--langit); height: 4px; border-radius: 4px; }
+@media (max-width: 991.98px) {
+  .tema .hero-overlay { background: rgba(11, 47, 94, .76); }
+}
+
+/* Judul, foto, kartu */
+.tema .section-title { font-size: clamp(26px, 3vw, 36px); }
+.tema main .text-primary { color: #155cb3 !important; }
+.tema .ratio.rounded-3 { border-radius: 20px !important; }
+.tema .products-section { background: #fff; }
+.tema .products-section h2::after {
+  content: ""; display: block; width: 64px; height: 6px;
+  margin: 8px 0 10px; border-radius: 6px; background: var(--langit);
+}
+.tema .card { --bs-card-bg: var(--susu); border: 0; border-radius: 20px; }
+.tema .card .ratio { margin: 10px 10px 0; width: auto; border-radius: 16px; }
+.tema .card-title { font-size: 18px; }
+.tema .card img { transition: transform .35s ease; }
+.tema .hover-card.show:hover { transform: translateY(-6px); }
+.tema .card:hover img { transform: rotate(-2deg) scale(1.07); }
+.tema .cta-box { background: var(--susu); border: 0; border-radius: 20px !important; padding: 32px !important; }
+.tema .cta-box h3 { font-size: 24px; }
+.tema .footer { background: var(--navy); }
+
+/* Gelombang susu */
+.tema .wave { display: flex; overflow: hidden; height: 40px; line-height: 0; }
+.tema .wave svg { flex: 0 0 100%; width: 100%; height: 100%; animation: alir 14s linear infinite; }
+.tema .wave-hero { position: absolute; left: 0; right: 0; bottom: -1px; fill: var(--krem); }
+.tema .wave-products { fill: #fff; margin-bottom: -1px; }
+.tema .wave-footer { fill: var(--navy); margin-bottom: -1px; }
+@keyframes alir { to { transform: translateX(-100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tema *, .tema *::before, .tema *::after { animation: none !important; transition: none !important; }
+  .tema .btn:hover, .tema .card:hover, .tema .card:hover img { transform: none !important; }
+}
+
+.tema .hero-tagline { font-size: clamp(13px, .9vw, 16px); }
+
+/* Navbar kaca buram. Menu HP yang terbuka tetap solid */
+.tema .pill {
+  background: rgba(255, 248, 236, .65);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(255, 255, 255, .5);
+}
+.tema .brand-sub, .tema .pill-nav .nav-link:not(.active):not(:active) { color: var(--navy); }
+.tema .pill-nav .nav-link:not(.active):not(:active):hover { background: rgba(255, 255, 255, .7); }
+
+/* Halaman selain Beranda */
+.tema .page-header { background: var(--susu); padding-top: 128px !important; }
+.tema main { overflow-x: clip; }
+.tema [id] { scroll-margin-top: 100px; }
+.tema .page-title { font-size: clamp(32px, 4vw, 48px); }
+.tema .subnav .nav-link { font-size: 14px; border-radius: 99px; background: #fff; }
+.tema .subnav .nav-link.active { background: var(--biru); color: #fff; }
+.tema .breadcrumb { --bs-breadcrumb-font-size: 13px; }
+.tema .soft-card, .tema .card.soft-card, .tema .mission-item, .tema .alert.notice, .tema .notice { --bs-card-bg: var(--susu); background-color: var(--susu); border-radius: 20px; }
+.tema .vision-box, .tema .lightbox-img { border-radius: 20px; }
+.tema .gallery-btn { border-radius: 20px; }
+.tema .modal { --bs-modal-border-radius: 20px; }
+.tema .map-link, .tema .map-link img { border-radius: 20px; }
+.tema .form-control { font-size: 16px; border-radius: 14px; }
+.tema .form-label, .tema .gallery-cap, .tema .news-meta, .tema .product-meta, .tema .cta-note, .tema .cta-box .cta-note, .tema .vision-note, .tema .invalid-feedback, .tema .notice { font-size: 13px; }
+.tema .gallery-name { font-size: 16px; }
+.tema .news-title, .tema .product-title, .tema .h6.section-heading { font-size: 18px; }
+.tema .h4.section-heading { font-size: 24px; }
+
+.tema .vision-box { border-radius: 20px !important; }
+
+/* Halaman selain Beranda: isi putih, bagian ajakan kontak krem */
+.tema.dalam { --bs-body-bg: #fff; background: #fff; }
+.tema.dalam .krem-band, .tema.dalam .wave-footer { background: var(--krem); }
+.tema.dalam .subnav .nav-link:not(.active) { background: var(--susu); }
+
+/* Gelombang di bawah judul halaman: warnanya sama dengan latar bagian di bawahnya */
+.tema.dalam .page-header { position: relative; padding-bottom: 80px !important; }
+.tema.dalam .page-header::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 40px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' d='M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z'/%3E%3C/svg%3E") repeat-x 0 0 / 1440px 100%;
+  animation: alir-judul 14s linear infinite;
+}
+.tema.dalam .page-header:has(+ .krem-band)::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath fill='%23fff8ec' d='M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z'/%3E%3C/svg%3E"); }
+@keyframes alir-judul { to { background-position-x: -1440px; } }
+.tema .success-title:focus { outline: none; }

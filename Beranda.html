@@ -6,21 +6,15 @@
   <title>TEFA UHT - Teaching Factory Susu Polije</title>
  
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Fredoka untuk judul -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
  
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <!-- TOP BAR. Utilitas Bootstrap: text-white (teks putih), small (teks kecil), py-1 (padding atas-bawah), d-flex + justify-content-between (dua teks di kiri dan kanan), d-none d-md-inline (disembunyikan di HP) -->
-  <div class="topbar text-white small py-1">
-    <div class="container d-flex justify-content-between">
-      <span>POLITEKNIK NEGERI JEMBER</span>
-      <span class="d-none d-md-inline">Pendidikan vokasi · Inovasi · Kolaborasi</span>
-    </div>
-  </div>
-
-  <!-- NAVBAR BOOTSTRAP (menggantikan navbar + hamburger buatan sendiri). navbar-expand-md = menu berjajar di layar >= 768px, jadi hamburger di bawahnya. sticky-top = menempel di atas saat di-scroll. Tombol hamburger membuka elemen id="menu" lewat data-bs-toggle="collapse" (tanpa JS buatan sendiri). -->
-  <nav class="navbar navbar-expand-md bg-white border-bottom sticky-top">
-    <div class="container">
+<body class="tema">
+  <!-- NAVBAR PILL. navbar-expand-lg = menu berjajar di layar >= 992px, di bawahnya jadi tombol menu. fixed-top = melayang di atas halaman. Bentuk kapsulnya diatur di style.css (.tema .pill-nav). -->
+  <nav class="navbar navbar-expand-lg pill-nav fixed-top" aria-label="Menu utama">
+    <div class="container pill">
       <a class="navbar-brand d-flex flex-column lh-1" href="Beranda.html">
         <strong class="brand-name">TEFA UHT</strong>
         <small class="brand-sub">Unit Produksi Susu · Polije</small>
@@ -29,7 +23,7 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="menu">
-        <ul class="navbar-nav ms-auto gap-md-4">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="Beranda.html">Beranda</a></li>
           <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
           <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
@@ -56,6 +50,8 @@
           </div>
         </div>
       </div>
+      <!-- GELOMBANG SUSU: dua SVG sama disusun berjajar supaya geraknya tersambung -->
+      <div class="wave wave-hero" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg></div>
     </header>
 
     <!-- TENTANG. GRID Bootstrap: row = baris, gy-4 gx-lg-5 = jarak antar kolom, col-md-6 = tiap kolom separuh lebar (6 dari 12) mulai layar md, menumpuk di HP. ratio ratio-* = kotak dengan perbandingan tetap untuk foto. -->
@@ -74,6 +70,7 @@
     </section>
 
     <!-- PRODUK. bg-body-tertiary = latar abu-abu muda bawaan Bootstrap. Judul + tombol: flex-column (bertumpuk di HP) lalu flex-md-row (sejajar di layar md). -->
+    <div class="wave wave-products" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg></div>
     <section class="products-section py-5">
       <div class="container">
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-3 mb-4">
@@ -98,7 +95,7 @@
           </div>
           <div class="col">
             <article class="card hover-card h-100 overflow-hidden" data-reveal>
-              <div class="ratio ratio-3x2 rounded-0 overflow-hidden bg-body-secondary "><img class="object-fit-cover" src="img/susu straw.jpg" alt="Susu pasteurisasi rasa cokelat dalam botol"></div>
+              <div class="ratio ratio-3x2 rounded-0 overflow-hidden bg-body-secondary "><img class="object-fit-cover" src="img/susu straw.jpg" alt="Susu pasteurisasi rasa stroberi dalam botol"></div>
               <div class="card-body">
                 <h3 class="card-title h6 fw-bold">Susu Pasteurisasi Strawberry</h3>
                 <p class="card-text small text-body-secondary">Perpaduan susu dengan cita rasa stroberi yang menyegarkan.</p>
@@ -108,7 +105,7 @@
           </div>
           <div class="col">
             <article class="card hover-card h-100 overflow-hidden" data-reveal>
-              <div class="ratio ratio-3x2 rounded-0 overflow-hidden bg-body-secondary "><img class="object-fit-cover" src="img/susu uht.avif" alt="Susu pasteurisasi rasa stroberi dalam botol"></div>
+              <div class="ratio ratio-3x2 rounded-0 overflow-hidden bg-body-secondary "><img class="object-fit-cover" src="img/susu uht.avif" alt="Ilustrasi susu UHT dalam kemasan karton dan gelas"></div>
               <div class="card-body">
                 <h3 class="card-title h6 fw-bold">Susu UHT</h3>
                 <p class="card-text small text-body-secondary">Diproses dengan suhu tinggi untuk daya simpan lebih lama.</p>
@@ -118,7 +115,7 @@
           </div>
           <div class="col">
             <article class="card hover-card h-100 overflow-hidden" data-reveal>
-              <div class="ratio ratio-3x2 rounded-0 overflow-hidden bg-body-secondary "><img class="object-fit-cover" src="img/susu steril.jpeg" alt="Susu pasteurisasi putih manis dalam botol"></div>
+              <div class="ratio ratio-3x2 rounded-0 overflow-hidden bg-body-secondary "><img class="object-fit-cover" src="img/susu steril.jpeg" alt="Susu steril dituang ke dalam gelas"></div>
               <div class="card-body">
                 <h3 class="card-title h6 fw-bold">Susu Steril</h3>
                 <p class="card-text small text-body-secondary">Susu yang melalui proses sterilisasi untuk menjaga kualitas dan daya simpannya.</p>
@@ -143,6 +140,7 @@
   </main>
 
   <!-- FOOTER. GRID: row g-4 = baris dengan jarak antar kolom. col-lg-5 / col-6 col-lg-4 / col-6 col-lg-3 = di layar besar ketiganya sejajar (5+4+3 = 12), di HP kolom pertama penuh dan dua lainnya berdampingan. -->
+  <div class="wave wave-footer" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg></div>
   <footer class="footer text-white-50 pt-5">
     <div class="container">
       <div class="row g-4">
