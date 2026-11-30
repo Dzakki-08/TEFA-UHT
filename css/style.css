@@ -724,3 +724,50 @@ small {
 .tema.dalam .page-header:has(+ .krem-band)::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath fill='%23fff8ec' d='M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z'/%3E%3C/svg%3E"); }
 @keyframes alir-judul { to { background-position-x: -1440px; } }
 .tema .success-title:focus { outline: none; }
+
+/* ===== HP (layar < 576px): semua diperkecil. Desktop dan tablet tidak berubah ===== */
+@media (max-width: 575.98px) {
+  .tema { --bs-body-font-size: 14px; font-size: 14px; }
+  .tema .container { padding-left: 18px; padding-right: 18px; }
+  .tema .container.pill { padding: 6px 8px 6px 18px; }
+  .tema .pill-nav { padding-top: 10px; }
+  .tema .brand-name { font-size: 16px; }
+  .tema .brand-sub { font-size: 11px; }
+
+  .tema .py-5 { padding-top: 28px !important; padding-bottom: 28px !important; }
+  .tema .pb-5 { padding-bottom: 28px !important; }
+  .tema .mb-5 { margin-bottom: 24px !important; }
+  .tema .mt-5 { margin-top: 24px !important; }
+
+  .tema .hero { min-height: 520px; padding-top: 64px; }
+  .tema .hero h1 { font-size: 30px; }
+  .tema .hero p { font-size: 14px; }
+  .tema .hero-eyebrow { font-size: 11px; }
+
+  .tema .page-header { padding-top: 92px !important; }
+  .tema.dalam .page-header { padding-bottom: 48px !important; }
+  .tema.dalam .page-header::after { height: 24px; }
+  .tema .wave { height: 24px; }
+  .tema .page-title { font-size: 28px; }
+  .tema .section-title, .tema .h4.section-heading, .tema .success-title { font-size: 21px; }
+  .tema .cta-box { padding: 20px !important; }
+  .tema .cta-box h3 { font-size: 19px; }
+
+  .tema .card-title, .tema .news-title, .tema .product-title, .tema .gallery-name, .tema .h6.section-heading { font-size: 15px; }
+  .tema .card-text, .tema .cta-box p, .tema main p.text-body-secondary { font-size: 14px; }
+  .tema .small, .tema small { font-size: 12.5px; }
+  .tema .btn { font-size: 13.5px; padding: .55rem 1.1rem; }
+  .tema .subnav .nav-link { font-size: 13px; padding: .4rem .8rem; }
+
+  /* kartu produk jadi 2 kolom supaya fotonya tidak raksasa */
+  .tema .products-section .row > *, .tema .row.row-cols-sm-2.row-cols-lg-3:has(.product-title) > * { width: 50%; padding-left: 5px; padding-right: 5px; }
+  .tema .products-section .row, .tema .row:has(.product-title) { margin-left: -5px; margin-right: -5px; --bs-gutter-y: 10px; }
+  .tema .products-section .card-body, .tema .card:has(.product-title) .card-body { padding: 10px; }
+  .tema .products-section .card .ratio, .tema .card:has(.product-title) .ratio { margin: 6px 6px 0; }
+  .tema .products-section .card-title, .tema .product-title { font-size: 14px; }
+  .tema .products-section .card-text, .tema .card:has(.product-title) p.small { font-size: 12px; }
+  .tema .product-meta { font-size: 11px; flex-wrap: wrap; }
+
+  /* input tetap 16px agar iPhone tidak otomatis zoom */
+  .tema .form-control { font-size: 16px; }
+}
