@@ -8,30 +8,11 @@
   <!-- Font Fredoka untuk judul -->
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/layout.js"></script>
 </head>
 <body class="tema dalam">
 
-  <nav class="navbar navbar-expand-lg pill-nav fixed-top" aria-label="Menu utama">
-    <div class="container pill">
-      <a class="navbar-brand d-flex flex-column lh-1" href="Beranda.html">
-        <strong class="brand-name">TEFA UHT</strong>
-        <small class="brand-sub">Unit Produksi Susu · Polije</small>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="menu">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
-          <li class="nav-item"><a class="nav-link" href="Beranda.html">Beranda</a></li>
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="tentang.html">Tentang Kami</a></li>
-          <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
-          <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li>
-          <li class="nav-item"><a class="nav-link" href="informasi.html">Informasi</a></li>
-          <li class="nav-item"><a class="nav-link" href="hubungi.html">Hubungi Kami</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+  <site-nav active="tentang.html"></site-nav>
 
   <main>
     <!-- PITA JUDUL HALAMAN. breadcrumb = komponen Bootstrap untuk jejak posisi halaman (pemisah "/" otomatis). py-4 py-md-5 = jarak atas-bawah, lebih besar di layar md ke atas. -->
@@ -114,36 +95,7 @@
     </section>
   </main>
 
-  <div class="wave wave-footer" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z"/></svg></div>
-  <footer class="footer text-white-50 pt-5">
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-5">
-          <h4 class="h5 fw-bold text-white">TEFA UHT</h4>
-          <p class="small">Teaching Factory UHT Produksi Susu Politeknik Negeri Jember. Ruang belajar, produksi, dan kolaborasi pengolahan susu.</p>
-          <p class="small mb-0">Tempat mahasiswa belajar langsung dari proses produksi susu UHT. Terbuka untuk magang dan kerja sama industri.</p>
-        </div>
-        <div class="col-6 col-lg-4">
-          <h5 class="small fw-bold text-white">Jelajahi</h5>
-          <ul class="list-unstyled d-flex flex-column row-gap-1 small mb-0">
-            <li><a href="Beranda.html">Beranda</a></li>
-            <li><a href="tentang.html">Tentang Kami</a></li>
-            <li><a href="produk.html">Produk</a></li>
-            <li><a href="layanan.html">Layanan</a></li>
-            <li><a href="informasi.html">Informasi</a></li>
-            <li><a href="hubungi.html">Hubungi Kami</a></li>
-          </ul>
-        </div>
-         <div class="col-6 col-lg-3">
-          <h5 class="small fw-bold text-white">Mari terhubung</h5>
-          <p class="small mb-0">Telepon : 0812 3456 7890<br>Email : tefa-uht@gmail.com</p>
-          <p class="small mb-0 mt-3">Alamat : Gedung Teknologi Pertanian, Politeknik Negeri Jember, Lingkungan Panji, Tegalgede, Sumbersari, Kab. Jember</p>
-        </div>
-      </div>
-      <hr class="border-light opacity-25 mt-4">
-      <p class="small pb-4 mb-0">© <span id="year">2026</span> TEFA UHT · Politeknik Negeri Jember. Purwarupa website institusional. Detail produk, layanan, dan kontak bertanda contoh perlu diverifikasi sebelum digunakan.</p>
-    </div>
-  </footer>
+  <site-footer></site-footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>

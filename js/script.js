@@ -1,5 +1,3 @@
-document.getElementById("year").textContent = new Date().getFullYear();
-
 const items = document.querySelectorAll("[data-reveal]");
 
 if ("IntersectionObserver" in window) {
@@ -19,3 +17,9 @@ if ("IntersectionObserver" in window) {
 
   items.forEach((el) => pengintai.observe(el));
 }
+
+// Berita di halaman Informasi dibuka di tab baru (rel mencegah halaman asal dikendalikan tab baru)
+document.querySelectorAll(".news-title a").forEach((link) => {
+  link.setAttribute("target", "_blank");
+  link.setAttribute("rel", "noopener noreferrer");
+});
